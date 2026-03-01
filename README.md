@@ -4,6 +4,8 @@ Compare basic one-liner system prompts against RISEN-structured prompts across t
 
 RISEN is a structured framework for writing system prompts: **R**ole, **I**nstructions, **S**teps, **E**xpectation, **N**arrowing. Each scenario runs both prompts so you can see the difference in output quality, structure, and focus.
 
+Read the full walkthrough: [Writing System Prompts That Actually Work: The RISEN Framework for AI Agents](https://dev.to/gunnargrosch/writing-system-prompts-that-actually-work-the-risen-framework-for-ai-agents-4p94)
+
 ## Scenarios
 
 | Scenario | Basic prompt | RISEN prompt | Run |
